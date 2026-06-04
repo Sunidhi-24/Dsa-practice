@@ -1,0 +1,14 @@
+Arrays
+** It is linear data structure.
+** Arrays are mutable (can be changed).
+** Collection of similar types of elements( homogenous elements ).
+** Arrays can store numbers, strings, boolean values, characters, objects, etc.
+** Finding an element in an array can be done by using its index if known, otherwise search with algorithms like Linear/Binary Search, or use a hash-based structure for faster repeated lookups. 
+** Elements are located in contiguous manner and it can be accessed with O(1) constant time.
+** The removal operation of the elements takes constant time O(1).
+
+Strings
+** Series of characters stored inspecific order.
+** Strings are immutable (unable to chnage it).
+** Each character in a string is assigned an index, starting from 0.
+** This zero-based indexing is a fundamental concept in working with strings and if negative indices are used then it is called negative indexing.
